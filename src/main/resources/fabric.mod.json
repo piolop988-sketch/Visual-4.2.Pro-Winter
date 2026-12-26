@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisual",
+  "version": "${version}",
+  "name": "Pulse Visual 4.4 Pro",
+  "description": "Custom GPU 3D visuals, TargetESP, ChinaHat, SwingAnimation 1-5, EntityESP, BlockESP, Config Profiles, Corner Festive Mascot, and Pulse-style ClickGUI with RMB settings.",
+  "authors": ["PulseVisual"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pro.pulsevisual.PulseVisualClient"
+    ]
+  },
+  "mixins": [
+    "pulsevisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
